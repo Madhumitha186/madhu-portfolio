@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects | Madhumitha </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="base.css">
+    <style>
+        .projects-section {
+            padding: 140px 0 100px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .project-card {
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            height: 100%;
+        }
+
+        .project-img {
+            height: 220px;
+            background: rgba(255, 255, 255, 0.02);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid var(--border-color);
+            position: relative;
+        }
+
+        .project-img i {
+            font-size: 3.5rem;
+            opacity: 0.5;
+            transition: var(--transition);
+        }
+
+        .project-card:hover .project-img i {
+            opacity: 1;
+            transform: scale(1.1);
+            color: var(--accent-color);
+        }
+
+        .project-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.8;
+            transition: var(--transition);
+        }
+
+        .project-card:hover .project-img img {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        .project-content {
+            padding: 2rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-content h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.2rem;
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        .project-content p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            flex-grow: 1;
+            line-height: 1.7;
+        }
+
+        .project-footer {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: auto;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .project-footer a {
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+
+        .project-footer a:hover {
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Port<span>folio</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="projects-section">
+            <div class="container fade-in">
+                <div style="text-align: center; margin-bottom: 5.5rem;">
+                    <h2 class="section-title" style="margin-bottom: 1rem;">Featured <span>Work</span></h2>
+                    <p style="color: var(--text-secondary); font-size: 1.2rem;">A selection of projects where I've
+                        applied my technical skills to solve problems.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                     <div class="glass-card project-card">
+                        <div class="project-img">
+                             <img src="../public/Event Management.png" alt="Event Management">
+    
+                        </div>
+                        <div class="project-content">
+                            <h3>Event Management</h3>
+                            <p>A responsive event showcase page built using HTML and CSS. It presents upcoming events with an attractive layout, clear headings, and visual gallery sections to improve user engagement and browsing experience.</p>
+                            <div class="project-footer">
+                                <a href="https://github.com/Madhumitha186/Event_Management.git"
+                                    target="_blank"><i class="fab fa-github"></i> Code</a>
+                                <!--  <a href="http://127.0.0.1:5500/index.html" target="_blank"><i
+                                        class="fas fa-external-link-alt"></i> Demo</a>  -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <!-- Project 3 -->
+                    <div class="glass-card project-card">
+                        <div class="project-img">
+                             <img src="../public/Client Side Form Validation.png" alt="Client Side Form Validation">
+                        </div>
+                        <div class="project-content">
+                            <h3>Client Side Form Validation</h3>
+                            <p>A comprehensive client-side validation system using HTML, CSS, and JavaScript. Enhances
+                                UX by providing immediate feedback before server submission.</p>
+                            <div class="project-footer">
+                                <a href="https://github.com/Madhumitha186/Clint-side-form-Validation-Project.git"
+                                    target="_blank"><i class="fab fa-github"></i> Code</a>
+                                <!--  <a href="http://127.0.0.1:5500/index.html" target="_blank"><i
+                                        class="fas fa-external-link-alt"></i> Demo</a>  -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="glass-card project-card">
+                        <div class="project-img">
+                            <img src="../public/BakeryManagement.jpeg" alt="Bakery Management">
+                        </div>
+                        <div class="project-content">
+                            <h3>Bakery Management System</h3>
+                            <p>A full-stack application for managing bakery daily operations, inventory tracking, order
+                                management, and billing system.</p>
+                            <div class="project-footer">
+                                <a href="https://github.com/Madhumitha186/FullStack-project.git" target="_blank"><i
+                                        class="fab fa-github"></i> Code</a>
+                                <!--  <a href="http://127.0.0.1:5500/" target="_blank"><i
+                                        class="fas fa-external-link-alt"></i> Demo</a>  -->
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/Madhumitha186" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/madhumitha-deivendran-6543442a4" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://www.hackerrank.com/madhudeivendran1" target="_blank"><i
+                        class="fab fa-hackerrank"></i></a>
+            </div>
+            <p class="copyright">© 2025 Madhumitha. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

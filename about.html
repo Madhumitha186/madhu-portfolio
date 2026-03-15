@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | UserName</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="base.css">
+    <style>
+        .about-section {
+            padding: 140px 0 100px;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--glass-shadow);
+        }
+
+        .placeholder-img {
+            height: 450px;
+            background: var(--card-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+            text-align: center;
+            padding: 2rem;
+            flex-direction: column;
+        }
+
+        .about-text h2 {
+            font-size: 3rem;
+            margin-bottom: 2rem;
+            color: var(--text-primary);
+            letter-spacing: -1.5px;
+        }
+
+        .about-text h2 span {
+            color: var(--accent-color);
+        }
+
+        .about-text p {
+            margin-bottom: 1.8rem;
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .education-section {
+            margin-top: 6rem;
+            text-align: center;
+        }
+
+        .edu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+            text-align: left;
+        }
+
+        .edu-item {
+            position: relative;
+        }
+
+        .edu-item h4 {
+            color: var(--text-primary);
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .edu-item p {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        .edu-item .date {
+            color: var(--accent-color);
+            font-size: 0.95rem;
+            font-weight: 700;
+        }
+
+        @media (max-width: 968px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Port<span>folio</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <div class="container">
+                <div class="about-grid fade-in">
+                    <div class="about-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-user-astronaut fa-4x"
+                                style="margin-bottom: 1.5rem; color: var(--accent-color);"></i>
+                            <p>UserName Profile Photo</p>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <h2>Personal <span>Bio</span></h2>
+                        <p>I'm currently pursuing my Bachelor's degree in Computer Science and Engineering at Nadar
+                            Saraswathi College of Engineering and Technology. I have a passion for creating innovative
+                            solutions and learning new technologies.</p>
+                        <p>My interests include web development, mobile app development, and full-stack development. I
+                            enjoy solving complex problems and turning ideas into reality through code.</p>
+                        <p>Passionate about coding and problem-solving, with a strong interest in developing efficient
+                            software solutions.</p>
+                        <a href="https://1drv.ms/i/c/50260d693122b7ab/Eeru464Q3FpHmECb-hdREAsBShJ4sz-2RkQHVxyxKXrGYQ?e=hrnkn1"
+                            class="btn btn-primary" download>Download CV <i class="fas fa-download"
+                                style="margin-left: 10px;"></i></a>
+                    </div>
+                </div>
+
+                <div class="education-section fade-in">
+                    <h2 class="section-title">Academic <span>Journey</span></h2>
+                    <div class="edu-grid">
+                        <div class="edu-item glass-card">
+                            <h4>BE in Computer Science</h4>
+                            <p>Nadar Saraswathi College of Engineering and Technology</p>
+                            <span class="date"><i class="far fa-calendar-alt"></i> 2023 - 2027</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/Madhumitha186" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/madhumitha-deivendran-6543442a4" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://www.hackerrank.com/madhudeivendran1" target="_blank"><i
+                        class="fab fa-hackerrank"></i></a>
+            </div>
+            <p class="copyright">© 2025 Madhumitha. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
